@@ -2,7 +2,16 @@
 # Tasks
 
 - [x] Create a uv environment
-- [x] install mujoco using pip package
-- [x] clone mujoco_menagerie to get model
-- install robosuite
-- 
+- [x] Install mujoco using pip package
+- [x] Clone mujoco_menagerie to get model
+- [x] Install robosuite
+- [ ] Explore the installed tools 
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+
