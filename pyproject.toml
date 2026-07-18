@@ -1,0 +1,12 @@
+[project]
+name = "touch-manipulation-ucl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "mujoco==3.3.0",
+    "requests>=2.34.2",
+    "robosuite>=1.5.2",
+]
