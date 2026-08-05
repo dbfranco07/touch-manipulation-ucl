@@ -46,6 +46,12 @@ Three people. One adviser deliverable per week. Roles:
 - [ ] **Deliverable:** completed coded database
 
 ### Week 5 - analysis
+- [x] Per-hand hardware reference with citations (`docs/hardware/`) - 15 hands, cite-or-
+      `unclear`, 27% of cells `unclear`. Feeds the frontier plot and the datasheet audit.
+- [ ] Add `n_dof` tie-break rule to `docs/survey/coding-schema.md` §B **before** Tier-1
+      coding - see the headline section of `docs/hardware/hardware-comparison.md`
+- [ ] Add `sharpa_wave` to `MODELS` in `sample/audit_hand_models.py` and regenerate
+      `sim_fidelity.csv` + the table in `docs/survey/README.md` together
 - [ ] Capability-requirement matrix (method family x hardware property)
 - [ ] Reproducibility numbers
 - [ ] Cost-capability frontier plot
