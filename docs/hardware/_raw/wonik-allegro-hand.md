@@ -119,3 +119,15 @@ notes: >
 - **Max joint torque.** The official current V4 product page states **0.70 Nm** max torque; the independent Wevolver aggregator instead lists **0.17 Nm** for "the Allegro Hand" (version unspecified on that page). Both recorded; the vendor figure is treated as more authoritative for V4 specifically, but the discrepancy is unresolved and may reflect Wevolver describing an older hand generation.
 - **DoF/DoA convention.** Unlike the Shadow hands, Allegro shows no n_dof vs n_doa conflict across any source found — every source (vendor, Wevolver, `lin-2025-iopreview`) agrees on 16/16.
 - **Year introduced.** No source directly and confidently states a launch year; 2008 is inferred only from a copyright-notice range on the Wonik wiki (site unreachable at fetch time, not independently re-verified) and should be treated as low-confidence, not a hard fact.
+- **Menagerie model generation (added 2026-08-06, during the 25-hand expansion).** This
+  stub left `menagerie_dir` as `TBD-local`. Reading
+  `mujoco_menagerie/wonik_allegro/README.md` directly from this repository's checkout
+  settles it, and not in this row's favour: the file is titled **"Allegro Hand V3
+  Description (MJCF)"**. The Menagerie model is a **V3**, so neither this V4 row nor the
+  new V5 row can claim that directory. `hands.csv` now records
+  `menagerie_dir: wonik_allegro [conflict]` and `sim_model_mjcf: yes [conflict]` here
+  rather than reassigning it, and the V5 row records `none`.
+  Consequence for `docs/survey/sim_fidelity.csv`: the Allegro fidelity comparison has been
+  matching **V4 datasheet specifications against a V3 model**, so any discrepancy it
+  reports cannot currently be attributed to modelling error rather than a genuine
+  generational hardware difference. Source key: `menagerie-wonik-allegro-readme`.

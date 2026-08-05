@@ -8,12 +8,19 @@ used inconsistently across the per-hand research stubs (e.g. two different keys 
 at the same competing-survey article); these have been merged into one entry, noted where
 it happened.
 
-## Unverified sources (9) -- check these first
+## Unverified sources (28 of 189, 14.8%) -- check these first
 
-These are the citations flagged `Verified: no` by the original researcher (dead link, HTTP
-403/404, WebSearch-snippet-only, or bot-walled). None of them anchors a load-bearing
-numeric claim in `hands.csv` on its own -- but they were part of the source list and should
-be the first thing re-checked before this bibliography is relied on for the survey paper.
+These are the citations flagged `Verified: no` (dead link, HTTP 403/404, paywall,
+WebSearch-snippet-only, or bot-walled). None of them anchors a load-bearing numeric claim
+in `hands.csv` on its own -- but they were part of the source list and should be the first
+thing re-checked before this bibliography is relied on for the survey paper.
+
+The unverified rate is a finding in its own right. It was 9/100 (9.0%) for the original 15
+hands and is 19/89 (21.3%) for the ten hands added in the expansion -- more than double.
+The newest hands are documented on sites that are JS-rendered, bot-walled, or paywalled,
+so the sourcing floor drops exactly where the hardware is most current.
+
+### From the original 15-hand pass (9)
 
 - `aimodels-2025-ruka-overview` (individual-paper) -- aimodels.fyi summary/details page for arXiv:2504.13165 (RUKA).
 - `dataconomy-2025-ruka` (product-page) -- Dataconomy news article. "RUKA: Print A High-performance Robot Hand For Under $1300."
@@ -24,6 +31,31 @@ be the first thing re-checked before this bibliography is relied on for the surv
 - `roboticscenter-2026-leapv1kit` (product-page) -- SVRC/Robotics Center store listing for "LEAP Hand v1 Assembly Kit (XC330 Bundle)."
 - `terryum-tactile-survey-DEAD` (survey) -- GitHub repo listed in task instructions as a tactile-sensor survey candidate.
 - `therobotreport-2025-dexee` (product-page) -- "DEX-EE hand helps Google DeepMind advance robotic manipulation." The Robot Report, Jan 30 2025.
+
+### From the 25-hand expansion (19)
+
+Full entries with URLs and failure modes are at #101-189. Ordered by how much weight the
+table currently rests on them, worst first:
+
+- `optimusk-2026-hardware` (#139, product-page) -- lowest-trust source in the file, yet the sole origin of two Optimus task rows and of a torque-sensing claim that was consequently recorded as `unclear`.
+- `robotera-2026-official-site-attempt` (#178, product-page) -- the *manufacturer's own* XHand1 pages returned only a banner; every XHand1 number in the table is reseller-sourced because of this.
+- `robotshop-2024-xhand1-manual-pdf` (#126, datasheet) -- Robot Era's official manual, public and fetchable, but an unreadable image scan. No value could be extracted.
+- `linkerbot-2026-l20-extendrobotics` (#164, product-page) -- HTTP 404; one of three disagreeing L20 prices.
+- `robotshop-2026-l20-title` (#167, product-page) -- HTTP 403 on page, mirror, and PDF manual; origin of the unconfirmed "20-DOF" and "EtherCAT" L20 claims.
+- `wuji-technology-2026-mjlab-github` (#119, datasheet) -- repo title asserts in-hand-reorientation RL sim2real; contents never fetched, so not coded.
+- `pandaily-2026-agilink-launch` (#158, product-page) -- paywalled/JS-gated; only the headline returned.
+- `robotsinternational-2026-omnihand-pro` (#160, product-page) -- snippet only; would have supplied the Ultra-T's `n_fingers`, which stays `unclear` without it.
+- `aiwiki-2026-figure03` (#114, survey) -- HTTP 429; one origin of the uncorroborated "16 DoF per hand / 44 DoF total" Figure 03 claim.
+- `robotics247-2026-figure03` (#144, product-page) -- HTTP 403.
+- `robotics247-2025-dex5-1-release` (#173, product-page) -- HTTP 403.
+- `originofbots-2026-v5-spec` (#184, product-page) -- HTTP 429.
+- `therobotreport-2026-redwood` (#106, individual-paper) -- snippet only.
+- `dronexl-2025-neo-price` (#148, product-page) -- snippet only; source of the earlier "22 DoF" NEO phrasing that conflicts with 1X's later "25 DoF."
+- `unitree-x-2025-dex5-announcement` (#172, product-page) -- X/Twitter, not fetchable; fully corroborated elsewhere.
+- `sawyermerritt-2026-xpost` (#138, product-page) -- X/Twitter, not fetchable; corroboration only.
+- `tesery-2026-v3patents` (#137, product-page) -- snippet only; corroboration only.
+- `zhihu-2026-linkerbot-tactile` (#115, survey) -- snippet only.
+- `zhihu-2026-linkerbot-funding` (#116, survey) -- snippet only, and carries the **same URL** as #115; the two keys may be one document. Unresolved.
 
 ## Individual papers
 
@@ -179,4 +211,195 @@ be the first thing re-checked before this bibliography is relied on for the surv
 99. `wonik-2026-v4productpage` -- Wonik Robotics. "Allegro Hand V4" product/spec page. URL: https://www.allegrohand.com/sub/product/p.php?idx=1. Verified: yes.
 100. `wonik-2026-v5plusproductpage` -- Wonik Robotics. "Allegro Hand V5 Plus" product/spec page. URL: https://www.allegrohand.com/sub/product/p.php?idx=4. Verified: yes.
 
-Total: 100 deduplicated sources (100 numbered entries), 9 unverified.
+Total for the original 15-hand pass: 100 deduplicated sources (100 numbered entries),
+9 unverified. The 25-hand expansion adds entries 101-189 below.
+
+---
+
+# Sources added in the 25-hand expansion (2026-08-06)
+
+Numbering continues from the original 100. These entries come from the ten stubs added
+when the table grew from 15 to 25 hands. They are kept in a separate block rather than
+interleaved so the original bibliography's numbering stays stable and citations already
+written against it do not shift.
+
+One key was **not** duplicated: `wonik-2026-v5plusproductpage` (#100) is the same document
+the V5 stub needed, and is reused rather than re-entered.
+
+The trust profile of this block is materially worse than the original 100, and that is the
+point. Nine of the ten new hands have no academic paper at all, so `product-page` sources
+dominate; several vendor sites (robotera.com, agilink storefront pages, RobotShop) are
+JS-rendered or bot-walled and could not be fetched, forcing reliance on resellers.
+Anything below tagged `Verified: no` was **not** used as the sole support for any numeric
+cell in `hands.csv`.
+
+## Individual papers
+
+101. `dexmachina-2025-arxiv` -- Wang et al. "DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation." arXiv:2505.24853, 2025. URL: https://arxiv.org/abs/2505.24853 (HTML: https://arxiv.org/html/2505.24853). Verified: yes.
+   Benchmarks six hand embodiments (XHand, Allegro, Inspire, Schunk, Ability, +1) under one method -- a rare direct cross-hand comparison. Flagged for Tier-2 deep reading.
+102. `kim-2026-contact-grounded-policy` -- "Contact-Grounded Policy: Dexterous Visuotactile Policy with Generative Contact Grounding." arXiv:2603.05687, ~March 2026. URL: https://arxiv.org/abs/2603.05687 (HTML: https://arxiv.org/html/2603.05687). Verified: yes.
+   Uses a *simulated* Tesollo DG-5F; its real-hardware runs used an "Allegro V5" with no SKU suffix, which is ambiguous among three current Wonik products.
+103. `chun-2025-isyhand` -- "ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm." arXiv. URL: https://arxiv.org/html/2509.26236v1. Verified: yes.
+   Cites the Tesollo DG-5F only as a concurrent design in its conclusion; no experiments on Tesollo hardware. Listed to document a search dead-end.
+104. `therobotreport-2026-figure03` -- The Robot Report. "Figure AI designs Figure 03 humanoid for AI, home use, and scaling." URL: https://www.therobotreport.com/figure-ai-designs-figure-03-humanoid-ai-home-use-scaling/. Verified: yes.
+   Tech press, treated as secondary despite the individual-paper type tag used by the originating stub. Confirms no DoF figure appears in the article.
+105. `forbes-2026-neo-hands` -- Forbes (John Koetsier). "Human-Level Hands? 1X Just Gave Humanoid Robot Neo Something Close" (2026-07-09). URL: https://www.forbes.com/sites/johnkoetsier/2026/07/09/human-level-hands-1x-just-gave-humanoid-robot-neo-something-close/. Verified: yes.
+106. `therobotreport-2026-redwood` -- The Robot Report. "1X's NEO humanoid gains autonomy with new Redwood AI model." URL: https://www.therobotreport.com/1xs-neo-humanoid-gains-autonomy-with-new-redwood-ai-model/. Verified: no.
+   WebSearch snippet only. Not used as sole support for any numeric cell.
+107. `humanoidsdaily-2026-agilink-unicorn` -- Humanoids Daily. "AGILINK Hits Unicorn Status: AGIBOT's Dexterous Hand Spin-off Raises Hundreds of Millions." URL: https://www.humanoidsdaily.com/news/agilink-hits-unicorn-status-agibot-s-dexterous-hand-spin-off-raises-hundreds-of-millions. Verified: yes.
+108. `humanoidsdaily-2026-agilink-ultra-m-contact` -- Humanoids Daily. "The Contact Problem: How AGILINK's New OmniHand 3 Ultra-M is Teaching Robots to Feel." URL: https://www.humanoidsdaily.com/news/the-contact-problem-how-agilink-s-new-omnihand-3-ultra-m-is-teaching-robots-to-feel. Verified: yes.
+   Primarily about the Ultra-M SKU; only its one Ultra-T-specific line is used.
+109. `spectrum-2026-agilink-contact` -- IEEE Spectrum. "Beyond Dexterity: Why Contact May Define the Next Era of Robotics." URL: https://spectrum.ieee.org/agilink-contact-intelligence-robot-manipulation. Verified: yes.
+   Describes the Ultra-M learning pipeline and tasks; does NOT describe the Ultra-T.
+110. `linkerbot-2025-pandaily-profile` -- Pandaily. "The Hand That Could Change Everything: Inside Linkerbot's Quest to Build the World's Most Dexterous Robotic Hand." URL: https://pro.pandaily.com/p/the-hand-that-could-change-everythinginside. Verified: yes.
+111. `therobotreport-2026-dg5fs-actuator` -- The Robot Report. "TESOLLO uses own actuator in DG-5F-S humanoid robotic hand." URL: https://www.therobotreport.com/tesollo-uses-own-actuator-dg-5f-s-humanoid-robotic-hand/. Verified: yes.
+112. `geeky-gadgets-2026-dg5fs` -- Geeky Gadgets. "Tesollo DG-5F-S Humanoid Robotic Hands: 20 DoF, Backdrivable Joints & 12kg Grip." URL: https://www.geeky-gadgets.com/tesollo-dg-5f-s-robotic-hand/. Verified: yes.
+   One of only two sources asserting DG-5F-S backdrivability; the vendor's own spec page does not use the word.
+113. `interestingengineering-2026-dg5fs` -- Interesting Engineering. "South Korean firm unveils robotic hand with human-scale dexterity at under 2 lb." URL: https://interestingengineering.com/ai-robotics/south-korean-robotic-hand. Verified: yes.
+
+## Surveys
+
+114. `aiwiki-2026-figure03` -- AI Wiki. "Figure 03" entry (wiki-style secondary compilation). URL: https://aiwiki.ai/wiki/figure_03. Verified: no.
+   WebFetch returned HTTP 429. Not used for any field value. A snippet of this page is one origin of the circulating but unconfirmable "16 DoF per hand / 44 DoF total-body" claim.
+115. `zhihu-2026-linkerbot-tactile` -- Zhihu. Article describing the LinkerHand tactile/force/vision multi-modal sensing stack. URL: https://zhuanlan.zhihu.com/p/1965095212423573658. Verified: no.
+   WebSearch snippet only. Not used as sole support for any numeric field.
+116. `zhihu-2026-linkerbot-funding` -- Zhihu. "灵心巧手完成数亿元A轮融资" (LinkerBot completes a several-hundred-million-yuan Series A). URL: https://zhuanlan.zhihu.com/p/1965095212423573658. Verified: no.
+   WebSearch snippet only; used for qualitative funding context in `notes` only. Note this URL is identical to #115 -- the two keys may resolve to the same document; unresolved.
+
+## Datasheets
+
+117. `wuji-2026-docs-overview` -- Wuji Technology. "Product Introduction," Docs Center, Wuji Hand latest overview. URL: https://docs.wuji.tech/docs/en/wuji-hand/latest/overview/. Verified: yes.
+   Page self-identifies its content as "Beta1 product specifications."
+118. `wuji-technology-2026-github-description` -- Wuji Technology. `wuji-description` GitHub repository (MIT-licensed URDF/MJCF/USD/STEP assets for Wuji Hand 2 Beta 1). URL: https://github.com/wuji-technology/wuji-description. Verified: yes.
+119. `wuji-technology-2026-mjlab-github` -- Wuji Technology. `wuji-mjlab` GitHub repository, titled "Wuji Hand in-hand reorientation RL with sim-to-real deployment, built on mjlab." URL: https://github.com/wuji-technology/wuji-mjlab. Verified: no.
+   Search snippet only; contents never fetched. A repository title is not a reported result -- recorded as a lead, not coded into `learning-methods.md` or `tasks.md`.
+120. `github-agibottech-2026-omnihand-sdk` -- AgibotTech. `agillink_omnihand_sdk` GitHub repository. URL: https://github.com/AgibotTech/agillink_omnihand_sdk. Verified: yes.
+   Documents O10 / O12 / H3L / O10-UMI models only -- notably NOT the Ultra-T or Ultra-M, and contains no MuJoCo or URDF assets.
+121. `linker-bot-2026-github-org` -- GitHub. `linker-bot` organization page (repo listing). URL: https://github.com/linker-bot. Verified: yes.
+122. `linker-bot-2026-github-urdf` -- GitHub. `linker-bot/linkerhand-urdf`, "LinkerHand Dexterous Hands URDF Model Files Repository." URL: https://github.com/linker-bot/linkerhand-urdf. Verified: yes.
+123. `linker-bot-2026-github-sim` -- GitHub. `linker-bot/linker-sim`, "Bimanual RL simulation workspace for AR5/P7/A7-lite arms paired with Linkerhand L6/O6/L25/L30, with Isaac Sim, MuJoCo, and Viser backends." URL: https://github.com/linker-bot/linker-sim. Verified: yes.
+   Composes L6/O6/L25/L30 -- the L20 is not among them, which is why the L20 row records `sim_model_mjcf: no`.
+124. `unitreerobotics-github-2025-dex5-1-urdf` -- Unitree Robotics. `unitree_ros`, `robots/dexterous_hand_description/dex5_1/` (contains `Dex5-URDF-L`, `Dex5-URDF-R`). URL: https://github.com/unitreerobotics/unitree_ros/tree/master/robots/dexterous_hand_description/dex5_1. Verified: yes.
+   Folder listing confirmed; individual URDF file contents not opened.
+125. `robotology-yarp-xhand-github` -- robotology. `yarp-device-xhand`, "Device to use the Robotera XHand1 with yarp." URL: https://github.com/robotology/yarp-device-xhand. Verified: yes.
+   Used only to confirm the EtherCAT interface and the absence of model files.
+126. `robotshop-2024-xhand1-manual-pdf` -- Robot Era (hosted on RobotShop's CDN). "X-Hand 1 Product Manual V1.0," dated 2024-10-15. URL: https://cdn.robotshop.com/media/E/ERA/RB-Era-01/pdf/x-hand-product-manual-1-0.pdf. Verified: no.
+   PDF fetched (HTTP 200) but the content is an image scan with no machine-readable text. The manufacturer's own manual exists and is public, yet no field value could be sourced from it -- listed for the audit trail.
+127. `wonikrobotics-git-2026-v5-ros1-readme` -- Wonik Robotics (official GitHub org). `allegro_hand_ros_v5` README, "Official Code Repository for controlling the Allegro Hand V5(4F) on ROS1." URL: https://github.com/Wonikrobotics-git/allegro_hand_ros_v5. Verified: yes.
+   Source of the quote "From V5, the hand is fully based on torque controller" -- a control-mode change, not evidence of a torque sensor.
+128. `wonikrobotics-git-2026-v5-windows3f-readme` -- Wonik Robotics (official GitHub org). `allegro_hand_windows-v5-3Finger` README. URL: https://github.com/Wonikrobotics-git/allegro_hand_windows-v5-3Finger. Verified: yes.
+   Windows control software only; contains no URDF, which is why the V5(3F) row records `sim_model_urdf: no`.
+129. `notmahi-2025-allegro-v5-pyapi` -- notmahi. `allegro-hand-v5`, "A pure Python library for controlling Allegro Hand V5 robotic hand without ROS dependencies." URL: https://github.com/notmahi/allegro-hand-v5. Verified: yes.
+   Third-party/unofficial; contains URDF meshes for the 4-finger configuration. Not used to justify `sim_model_urdf: yes` for the 3F SKU.
+130. `menagerie-wonik-allegro-readme` -- Google DeepMind. `mujoco_menagerie/wonik_allegro/README.md`, read locally from this repository's checkout at `/Users/deomary/projects/touch-manipulation-ucl/mujoco_menagerie/wonik_allegro/README.md`. URL: https://github.com/google-deepmind/mujoco_menagerie/blob/main/wonik_allegro/README.md. Verified: yes.
+   **Load-bearing.** Titled "Allegro Hand V3 Description (MJCF)" -- the source of the finding that the Menagerie Allegro model is V3, not V4. See `hardware-comparison.md`.
+131. `tesollo-github-2026-tesollo-model` -- Tesollo. `tesollodelto/tesollo_model`, `dg5fs/` directory (URDF, MJCF, mesh, USD assets). URL: https://github.com/tesollodelto/tesollo_model/tree/main/dg5fs. Verified: yes.
+   Directory listing fetched; individual file contents not opened.
+
+## Product pages
+
+132. `droids-2026-forearm` -- Droids (Substack). "The Forearm Is the New Hand: Inside Tesla's Optimus V3 Patents." URL: https://droids.substack.com/p/the-forearm-is-the-new-hand-inside. Verified: yes.
+   Patent-analysis tech journalism, treated as secondary. Primary citation for the Optimus row -- there is no Tesla-authored alternative.
+133. `teslarati-2026-v3patents` -- Teslarati. "Tesla Optimus V3 hand and arm details revealed in new patents." URL: https://www.teslarati.com/tesla-optimus-v3-hand-arm-details-revealed-new-patents/. Verified: yes.
+134. `basenor-2026-25actuators` -- Basenor. "Tesla Optimus Gen 3 Hand Patents Revealed: 25 Actuators, 22 DoF." URL: https://www.basenor.com/blogs/news/tesla-optimus-gen-3-hand-patents-revealed-25-actuators-22-dof. Verified: yes.
+135. `wetalktesla-2026-didntwork` -- We Talk Tesla. "Tesla Filed a Patent for the Optimus V3 Hand, Then Elon Musk Said It 'Didn't Actually Work'" (2026-04-20). URL: https://wetalktesla.com/2026/04/20/tesla-filed-patent-optimus-v3-hand-then-elon/. Verified: yes.
+   Reports the claim that the patented design failed durability testing and was replaced before publication. Directly contradicts #136.
+136. `gearmusk-2026-handpatent` -- Gear Musk. "Tesla Optimus V3 Robot Hand Patent Reveals Tendon-Driven, Human-Like Finger Architecture" (2026-04-17). URL: https://gearmusk.com/2026/04/17/optimus-v3-hand-patent/. Verified: yes.
+   Argues the patent "strongly suggests" the design is production-bound. Directly contradicts #135.
+137. `tesery-2026-v3patents` -- Tesery. "Tesla Optimus V3 Hand & Arm Patents Revealed..." URL: https://www.tesery.com/blogs/news/teslas-next-leap-optimus-v3s-revolutionary-hand-and-arm-design-revealed-in-new-patents. Verified: no.
+   WebSearch snippet only. Corroboration for the 22-DoF/tendon claim only, never sole support.
+138. `sawyermerritt-2026-xpost` -- Sawyer Merritt (X/Twitter). Post describing the Optimus V3 hand patent. URL: https://x.com/SawyerMerritt/status/2044794231303123033. Verified: no.
+   X content not fetchable by this tool. Corroboration only.
+139. `optimusk-2026-hardware` -- optimusk.blog. "Tesla Optimus Hardware: Actuators, Hands & Sensors (2026)." URL: https://optimusk.blog/blog/tesla-optimus-hardware-specs/. Verified: no.
+   Lowest-trust tier used anywhere in this bibliography. Sole origin of the "every actuator includes a joint torque sensor" claim, which is therefore recorded as `unclear` in `hands.csv`, and of two Optimus task rows in `tasks.md`.
+140. `figure-2025-figure03-blog` -- Figure AI. "Introducing Figure 03" (official product/press blog post). URL: https://www.figure.ai/news/introducing-figure-03. Verified: yes.
+   Fetched in full and searched twice for any DoF/mass/force figure -- contains none beyond the 3 g tactile sensitivity claim and 2 kW wireless charging.
+141. `figure-2025-figure-mainpage` -- Figure AI. Main "Figure" robot page with a brief spec table. URL: https://www.figure.ai/figure. Verified: yes.
+   Publishes whole-robot height/weight/payload/runtime/speed only; no hand-level specification.
+142. `humanoidapplications-2026-figure03` -- Humanoid Applications. "Figure 03 by Figure AI -- Specs, Price & Use Cases." URL: https://humanoidapplications.com/robot/figure-03/. Verified: yes.
+   Third-party aggregator. Its "16 DoF per hand" figure is not corroborated by any first-party page.
+143. `humanoidpress-2026-figure03db` -- Humanoid.press. "Figure 03 Humanoid Robot" database entry. URL: https://www.humanoid.press/database/database-figure-03-humanoid-robot/. Verified: yes.
+   States two different whole-robot prices ($20,000 and $130,000) within one page -- an internal inconsistency, recorded as an indicator of the noise level in Figure 03 secondary coverage.
+144. `robotics247-2026-figure03` -- Robotics 24/7. "Figure AI releases Figure 03, its third-generation humanoid robot." URL: https://www.robotics247.com/article/figure_ai_releases_figure_03_its_third_generation_humanoid_robot. Verified: no.
+   WebFetch returned HTTP 403. Not used for any field value.
+145. `1x-2026-neos-hands` -- 1X Technologies. "NEO's Hands | An API to the Physical World" (2026-07-09). URL: https://www.1x.tech/discover/neos-hands. Verified: yes.
+   The most technically detailed first-party page of the three humanoid-integrated hands -- source of the 45 N fingertip force, +/-0.2 mm accuracy, and explicit backdrivability claim.
+146. `1x-2025-neo-home-robot` -- 1X Technologies. "NEO Home Robot" product page. URL: https://www.1x.tech/discover/neo-home-robot. Verified: yes.
+147. `1x-2026-redwood-ai` -- 1X Technologies. "Redwood AI" product/discover page. URL: https://www.1x.tech/discover/redwood-ai. Verified: yes.
+   Source of both NEO vendor-claim (`†`) cells in `learning-methods.md`.
+148. `dronexl-2025-neo-price` -- DroneXL. "1X's $20,000 NEO Humanoid Robot Launches With A Catch..." (2025-10-29). URL: https://dronexl.co/2025/10/29/1xs-neo-humanoid-robot-launches-chores/. Verified: no.
+   WebSearch snippet only. Used for the earlier "22-degree of freedom five-finger hands" phrasing and whole-robot price context; never for a hand-only numeric field.
+149. `wuji-2026-hand2-productpage` -- Wuji Technology. "Wuji Hand 2" product page. URL: https://wuji.tech/en/hand2. Verified: yes.
+   Publishes no price.
+150. `usrobotstore-2026-wujihand2` -- US Robot Store. "Wuji Hand 2 | 20-DoF Dexterous Robotic Hand for Humanoid Robots" (reseller). URL: https://www.usrobotstore.com/products/wuji-hand-2-20-dof-dexterous-robotic-hand-for-humanoid-robots. Verified: yes.
+151. `aifitlab-2026-wujihand2` -- AIFITLAB. "WUJI HAND 2" (reseller). URL: https://aifitlab.com/products/wuji-hand-2. Verified: yes.
+   Disagrees with the vendor docs on comms (1000BASE-T vs 100BASE-TX) and supply voltage.
+152. `revolutioninai-2026-wujihand` -- Revolution in AI (blog). "The Wuji Hand Is a $5,000 Robot Hand That Exposes Humanoid Robotics' Real Problem" (2026-07). URL: https://www.revolutioninai.com/2026/07/wuji-hand-robot-direct-drive-humanoid.html. Verified: yes.
+   The article itself cautions that no independent third-party testing of the Wuji Hand 2 has been published. Used only for manufacturer framing and the ICRA 2026 debut date.
+153. `humanoidsdaily-2025-wujihand` -- Humanoids Daily. "Wuji Tech Reveals High-Dexterity Robotic Hand for Humanoid Applications." URL: https://www.humanoidsdaily.com/news/wuji-tech-reveals-high-dexterity-robotic-hand-for-humanoid-applications. Verified: yes.
+   Describes the **Gen-1** Wuji Hand (580 g, 10 kg grasp, +/-1 mm), NOT Hand 2. Used only to establish the generational distinction.
+154. `agilink-2026-ultra-t-product-page` -- AGILINK. "OmniHand 3 Ultra-T" product page. URL: https://www.agilink-ai.com/omni-hand3-ultra-t.html. Verified: yes.
+155. `agilink-2026-ultra-m-product-page` -- AGILINK. "OmniHand Ultra-M -- Flagship direct-driven dexterous hand." URL: https://www.agilink-ai.com/ultra-m.html. Verified: yes.
+   Sibling-SKU contrast only; not used for any Ultra-T cell.
+156. `agilink-2026-about` -- AGILINK. "About AGILINK | Make Dexterity Real." URL: https://www.agilink-ai.com/about.html. Verified: yes.
+157. `agilink-2026-homepage` -- AGILINK. Company homepage / product navigation. URL: https://www.agilink-ai.com/. Verified: yes.
+158. `pandaily-2026-agilink-launch` -- Pandaily. "AGILINK Launches OmniHand 3 Series, Ships Over 8,000 Dexterous Hands." URL: https://pandaily.com/agilink-launches-omni-hand-3-series-ships-over-8-000-dexterous-hands. Verified: no.
+   WebFetch returned only the headline (paywalled/JS-gated). Not sole support for any numeric cell.
+159. `store-agibot-2026-dexterous-hand` -- AGIBOT official storefront, "Dexterous Hand" collection. URL: https://store.agibot.com/collections/dexterous-hand. Verified: yes.
+   Confirms pricing for OmniHand 2025 / 2025 w-Tactile / Pro 2025, and confirms that neither Ultra-T nor Ultra-M is listed at any price.
+160. `robotsinternational-2026-omnihand-pro` -- Robots International. "Agibot Omnihand Pro 2025 Anthropomorphic Five-Finger Dexterous Robot Hand." URL: https://www.robotsinternational.com/Agibot-Omnihand-Pro-2025.htm. Verified: no.
+   WebSearch snippet only. Explicitly NOT used to support `n_fingers` for the Ultra-T, which stays `unclear`.
+161. `robotsasia-2026-omnihand-series` -- Robots Asia. "AgiBot OmniHand Asia | Dexterous Robot Hand Full Guide." URL: https://www.robotsasia.com/AgiBot-OmniHand-Series.htm. Verified: yes.
+   Confirms no Ultra-T/Ultra-M listing or pricing.
+162. `linkerbot-2026-l20-openelab` -- OpenELab. "LINKERBOT Linker Hand L20 21-DOF Dexterous Robotic" product page. URL: https://openelab.io/products/linker-hand-linkerbot-l20-21. Verified: yes.
+   The one directly-verified L20 spec page; explicitly states the tactile taxel count is "not specified," which is why the circulating 72-cell figure was not adopted.
+163. `linkerbot-2026-l20-aifitlab` -- AIFITLAB. "LINKERBOT Linker Hand L20" product page. URL: https://aifitlab.com/products/linkerbot-linker-hand-l20. Verified: yes.
+164. `linkerbot-2026-l20-extendrobotics` -- Extend Robotics. "Linkerbot Linker Hand L20" product page. URL: https://www.extendrobotics.com/product-page/linkerbot-linker-hand-l20. Verified: no.
+   WebFetch returned HTTP 404 on this pass; figures attributed to it came from a WebSearch summary. Corroborating only.
+165. `robotsusa-2026-linkerbot-catalog` -- RobotsUSA. "Linkerbot Dexterous Robotic Hands & Manipulation" catalog. URL: https://www.robotsusa.com/Linkerbot.htm. Verified: yes.
+166. `playrobot-2026-l20-shop` -- PlayRobot. "Linker Hand L20 五指靈巧手" shop listing. URL: https://shop.playrobot.com/products/linker-hand-l20. Verified: yes.
+   Limited spec detail; used for finger count.
+167. `robotshop-2026-l20-title` -- RobotShop / RobotShop UK. "Linker Hand L20" listing titles ("20-DOF Multi-Sensor Dexterous Hand with EtherCAT/CAN & ROS 2 Support"). URL: https://www.robotshop.com/products/robx-linker-hand-l20. Verified: no.
+   HTTP 403 on the main page, the UK mirror, and the linked PDF manual; only search-result titles visible. Recorded to flag the "20-DOF" and "EtherCAT" conflicts, not used as support.
+168. `unitree-2025-dex5-1-product-page` -- Unitree Robotics. "Dex5-1 -- Smart Adaptability, Instant Responsiveness." URL: https://www.unitree.com/Dex5-1/. Verified: yes (fetched twice, consistent).
+169. `openelab-2025-dex5-1-review` -- OpenELAB Technology Ltd. "Unitree Dex5-1 Tactile Hand Review & Specs: 20-DOF Robotic Manipulation." URL: https://openelab.io/blogs/learn/unitree-dex5-1-tactile-hand-review-20-dof-robotic-manipulation. Verified: yes.
+   Source of the 94-taxel layout breakdown (10 palm + 6 per fingertip + 6 per phalanx + 6 per finger root).
+170. `robostore-2025-dex5-1-product-page` -- RoboStore. "Unitree Dex5-1 Robotic Hand (Individual)." URL: https://robostore.com/products/unitree-dex5-1. Verified: yes.
+   Reseller quote ($25,000), not a Unitree list price. The "(Individual)" framing is what establishes standalone sale, and hence the `research-product` availability class.
+171. `humanoidguide-2025-dex5-1-product-page` -- Humanoid.guide. "Unitree Dex5-1 Robotic Dexterous Hand with Tactile Sensing." URL: https://humanoid.guide/product/dex5-1/. Verified: yes.
+   Reseller quote ($6,000) -- roughly 4x below #170 with no explanation found.
+172. `unitree-x-2025-dex5-announcement` -- Unitree Robotics (@UnitreeRobotics), X/Twitter post announcing the "Dex5 Dexterous Hand," 2025-04-02. URL: https://x.com/UnitreeRobotics/status/1906973346266534224. Verified: no.
+   Snippet only. All figures it repeats are corroborated by #168 and #169.
+173. `robotics247-2025-dex5-1-release` -- Robotics 24/7. "Unitree releases new Dex5-1 humanoid robot hand." URL: https://www.robotics247.com/article/unitree-releases-new-dex5-1-humanoid-robot-hand. Verified: no.
+   WebFetch returned HTTP 403. Not used for any field value.
+174. `aifitlab-2026-xhand1-product-page` -- AIFITLAB. "ROBOTERA XHAND 1" product page (reseller). URL: https://aifitlab.com/products/robotera-xhand-1. Verified: yes.
+   The most detailed technical breakdown found for this hand from any source, vendor included -- primary citation for the XHand1 row by default rather than by preference.
+175. `humanoidguide-2026-xhand1-product-page` -- Humanoid.guide. "Robotera XHAND1 -- 12-DoF Dexterous Robotic Hand." URL: https://humanoid.guide/product/xhand1/. Verified: yes.
+176. `roboticstomorrow-2024-xhand-debut` -- RoboticsTomorrow. "Humanoid Robot Developer Robot Era Debuts Dexterous, Versatile XHand for Object Manipulation" (2024-05-20). URL: https://www.roboticstomorrow.com/news/2024/05/20/humanoid-robot-developer-robot-era-debuts-dexterous-versatile-xhand-for-object-manipulation/22602/. Verified: yes.
+177. `manufacturingtomorrow-2024-xhand-debut` -- ManufacturingTomorrow. Same press release text as #176 (2024-05-20). URL: https://www.manufacturingtomorrow.com/news/2024/05/20/humanoid-robot-developer-robot-era-debuts-dexterous-versatile-xhand-for-object-manipulation/22783/. Verified: yes.
+178. `robotera-2026-official-site-attempt` -- Robot Era, official site. Attempted URLs https://www.robotera.com/en/product/xhand1 and https://www.robotera.com/en/product/xhand.html. Verified: no.
+   Both fetches returned only a page header/banner with no specification content (JS-rendered SPA). Not used to support any field. **This is why every XHand1 number in the table is reseller-sourced.**
+179. `wonik-2026-v5-3f-productpage` -- Wonik Robotics. "Allegro Hand V5" (3-finger / 9-DoF) product/spec page. URL: https://www.allegrohand.com/sub/product/p.php?idx=3. Verified: yes.
+   The page establishing that unqualified "V5" means the 3-finger SKU.
+180. `humanoidguide-2026-v5-productpage` -- Humanoid.guide. "Allegro Hand V5 - Wonik Robotics" listing. URL: https://humanoid.guide/product/allegro-hand-v5/. Verified: yes.
+   Low trust: titled "V5" but every spec on the page (16 DoF, 4 fingers, 1.024 kg, 15 kg payload, $11,000) matches V5 **Plus**. Not used for any numeric field.
+181. `mybotshop-2026-v5-listing` -- MYBOTSHOP GmbH. "Allegro Hand V5" reseller listing. URL: https://www.mybotshop.de/Allegro-Hand-V5_1. Verified: yes.
+   Price shown as "price on request" -- confirms `unclear` rather than supplying a number.
+182. `mybotshop-2026-v5plus-listing` -- MYBOTSHOP GmbH. "Allegro Hand V5 Plus w/ Fingertip Sensor" reseller listing. URL: https://www.mybotshop.de/Allegro-Hand-V5-Plus-w-Fingertip-Sensor_1. Verified: yes.
+   EUR 25,599.00 -- a real transactional price, but for the V5 Plus SKU, which has no row in this table.
+183. `wonikrobotics-2026-newsroom` -- Wonik Robotics. Official homepage/newsroom. URL: https://wonikrobotics.com/en/. Verified: yes.
+   Records the V5 Sense launch (~May 2026) and claims of V5 Plus research at RSS 2026 / CVPR 2026 with no recoverable title or link. Also the sole (weak) basis for the V5 `year_introduced`.
+184. `originofbots-2026-v5-spec` -- OriginOfBots. "Allegro Hand V5 by Wonik Robotics (2025) Specs & Review." URL: https://www.originofbots.com/humanoid-robot-hand/allegro-hand-v5-by-wonik-robotics-robot-hand-specifications. Verified: no.
+   WebFetch returned HTTP 429. Not used for any field value.
+185. `tesollo-2026-dg5fs-product-page` -- Tesollo Inc. "DG-5F-S | Compact & Lightweight High-DoF Robotic Hand." URL: https://en.tesollo.com/dg-5f-s/. Verified: yes.
+186. `tesollo-2026-dg5f-product-page` -- Tesollo Inc. "DG-5F | Humanoid Robotic Hand for Dexterous Manipulation." URL: https://en.tesollo.com/dg-5f/. Verified: yes.
+   Content on first fetch overlapped heavily with the DG-5F-M page; treated as low-confidence for DG-5F-specific numbers.
+187. `tesollo-2026-dg5fm-product-page` -- Tesollo Inc. "DG-5F-M | Humanoid Robotic Hand for Dexterous Manipulation." URL: https://en.tesollo.com/dg-5f-m/. Verified: yes.
+   Variant comparison only; not used for DG-5F-S identifying fields.
+188. `tesollo-2026-dg5f-news-uid125` -- Tesollo Inc. "TESOLLO Unveils High-Performance Humanoid Robot Hand, DG-5F," news release. URL: https://en.tesollo.com/news/?mod=document&uid=125. Verified: yes.
+189. `knoxlabs-2026-dg5fs-product-page` -- Knoxlabs. "DG-5F-S Robotic Hand" (authorized US reseller). URL: https://www.knoxlabs.com/products/dg-5f-s-robotic-hand. Verified: yes.
+   Itemized price and the most detailed public spec table for this SKU, including the +/-0.1 degree angular repeatability figure that could not be converted to mm.
+
+Expansion block total: 89 sources (entries 101-189), 19 unverified.
+
+**Running total across the whole file: 189 deduplicated sources, 28 unverified (14.8%).**

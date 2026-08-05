@@ -16,6 +16,7 @@ datasheet side of the MuJoCo sim-fidelity audit.
 | `learning-methods.md` | hand x `method_family` matrix, cited |
 | `tasks.md` | hand x `task_category` matrix + raw task lists |
 | `sources.md` | Numbered bibliography. Every cell keys into this. |
+| `glossary.md` | Definitions for the technical vocabulary used by every file above |
 | `_raw/<slug>.md` | Per-hand research stub. The audit trail — kept, not deleted. |
 
 ## The two rules
@@ -43,6 +44,24 @@ Do not coin new values — rows must merge into the main coded database later.
 | `manufacturer` | string | Company or originating lab |
 | `year_introduced` | int | Year of the primary paper or product release |
 | `hand_class` | **(schema)** | `parallel` / `underactuated` / `fully-actuated-rigid` / `tendon-driven` / `soft` / `hybrid` |
+| `availability` | `open-source` / `research-product` / `humanoid-integrated` / `unclear` | How you would obtain the hand. See below. |
+
+`availability` is **not** in `../survey/coding-schema.md` — it is local to this directory,
+added when the table expanded to cover humanoid-integrated hands. It exists because
+`price_usd` alone cannot distinguish "the vendor won't quote a price" from "this hand is
+not sold at all," and the cost-capability frontier must not silently plot the two the same
+way.
+
+| Value | Meaning |
+|---|---|
+| `open-source` | CAD/BOM public; a lab can build one (LEAP, ORCA, RUKA, DexHand, Aero Hand) |
+| `research-product` | Purchasable as a hand, possibly quote-only (Shadow, Allegro, Schunk, Inspire, Sharpa) |
+| `humanoid-integrated` | Exists only as a subsystem of a humanoid, not separately sold (Optimus Gen 3, Figure 03, NEO) |
+| `unclear` | Cannot be settled from the sources cited in that row |
+
+The `humanoid-integrated` rows are the least documented in the table by a wide margin, and
+that is a finding rather than a defect in the research: the most publicized hands in the
+field publish the least verifiable hardware specification.
 
 ### Kinematics and actuation
 

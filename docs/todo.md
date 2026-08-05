@@ -48,8 +48,24 @@ Three people. One adviser deliverable per week. Roles:
 ### Week 5 - analysis
 - [x] Per-hand hardware reference with citations (`docs/hardware/`) - 15 hands, cite-or-
       `unclear`, 27% of cells `unclear`. Feeds the frontier plot and the datasheet audit.
+- [x] Expanded to **25 hands** (2026-08-06): +10 recent/SotA hands, new `availability`
+      column, `glossary.md` added. 28.0% of cells `unclear` (175/625). Headline: the
+      three `humanoid-integrated` hands (Optimus Gen 3, Figure 03, NEO) are **52%
+      `unclear`** vs ~24% for purchasable and open-source hands.
 - [ ] Add `n_dof` tie-break rule to `docs/survey/coding-schema.md` §B **before** Tier-1
-      coding - see the headline section of `docs/hardware/hardware-comparison.md`
+      coding - see the headline section of `docs/hardware/hardware-comparison.md`.
+      Now needs **three** clauses, not one: (a) joints-before-coupling vs independent
+      actuators; (b) the wrist is not part of the hand (AGILINK, 1X, and Tesla each bundle
+      it differently); (c) `n_doa > n_dof` is legal - the Tesla row is overactuated, not a
+      data-entry error
+- [ ] **Fix before the sim-fidelity audit runs:** `mujoco_menagerie/wonik_allegro` is
+      titled "Allegro Hand V3 Description (MJCF)" - it is **not** V4. The Allegro row in
+      `sim_fidelity.csv` is comparing V4 datasheet specs against a V3 model, so any
+      discrepancy it reports is currently uninterpretable
+- [ ] Decide how the cost-capability frontier handles `availability` -
+      `humanoid-integrated` hands have no price and cannot be plotted; the recommendation
+      in `hardware-comparison.md` is to plot the 22 priced/purchasable hands and report
+      the other three as a measured exclusion
 - [ ] Add `sharpa_wave` to `MODELS` in `sample/audit_hand_models.py` and regenerate
       `sim_fidelity.csv` + the table in `docs/survey/README.md` together
 - [ ] Capability-requirement matrix (method family x hardware property)
