@@ -7,6 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "imageio>=2.37.3",
     "ipykernel>=7.3.0",
+    "mediapy>=1.2.7",
     "mujoco==3.3.0",
     "requests>=2.34.2",
     "robosuite>=1.5.2",
