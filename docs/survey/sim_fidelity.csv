@@ -1,8 +1,0 @@
-model,n_dof,n_hinge,n_slide,n_actuators,underactuated,transmissions,n_tendons,n_tendons_limited,n_equality_constraints,joints_unlimited,total_hinge_range_deg,actuator_force_range,actuators_force_unlimited,n_geoms,geoms_default_friction,geoms_default_solref,n_touch_sensors,timestep,solver_iterations
-leap_hand,16,16,0,16,no,joint:16,0,0,0,0,2253.4,unlimited,16,88,0,0,0,0.002,100
-shadow_hand,24,24,0,20,yes,"joint:16,tendon:4",4,0,0,0,1852.0,-10.00..10.00,0,62,62,0,0,0.002,100
-wonik_allegro,16,16,0,16,no,joint:16,0,0,0,0,1463.2,unlimited,16,42,42,42,0,0.002,100
-shadow_dexee,12,12,0,12,no,joint:12,0,0,0,0,1260.0,-0.90..1.20,0,101,101,83,0,0.002,100
-tetheria_aero_hand,16,16,0,7,yes,"joint:1,tendon:6",20,0,5,0,1414.8,unlimited,7,93,0,0,0,0.01,5
-robotiq_2f85,8,8,0,1,yes,tendon:1,1,0,3,0,597.3,-5.00..5.00,0,28,24,24,0,0.002,100
-panda_hand,2,0,2,1,yes,tendon:1,1,0,1,0,0.0,-100.00..100.00,0,22,22,22,0,0.002,100
