@@ -1,0 +1,94 @@
+Manufacturer	Hand
+-	Human Hand
+Robotiq	2F-85/2F-140/Hand-E
+	3-finger adaptive robot gripper
+Robotis	RH-P12-RN
+Weiss Robotics	GRIPKIT CR (EASY/ PLUS/ PRO)
+	GRIPKIT Industrial (E PRO)
+	GRIPKIT Industrial (P PRO)
+	GRIPKIT Industrial (PZ PRO)
+Barrett	BarrettHand
+Schunk	SVH
+Seed Robotics	RH8D
+Wonik Robotics	Allegro Hand
+Shadow Robot Company	Shadow Smart Grasper
+	Shadow dextrous hand
+	Shadow dextrous hand lite
+	Shadow dextrous hand extra lite
+	Shadow dextrous hand super lite
+Prensilia	IH2 Azzurra
+	Mia Hand
+Steeper	steeper Myo Kinisi
+Ottobock	SensorHand Speed
+	Ottobock BeBionic
+Ossur	Ossur iLimb
+Psyonic	Psyonic Ability hand
+Vincent Systems	Vincent hand
+Covvi	Covvi Nexus Hand
+Taska	Taska hand
+RightHand Robotics	ReFlex Hand
+MIT CSAIL [2]	EyeSight Hand
+Academic (unspecified institution) [3]	GTac-Gripper
+University of Bologna / EU DEXMART Project [4]	DEXMART Hand
+DLR (German Aerospace Center) Institute of Robotics and Mechatronics	DLR-Hand II
+University of Washington (Vikash Kumar) [6]	ADROIT hand
+Carnegie Mellon University	LEAP Hand
+University of Pisa / Istituto Italiano di Tecnologia (Centro Piaggio) [8]	Pisa/IIT SoftHand
+Imperial College London (Dyson School of Design Engineering) [9]	RUTH Gripper
+Universitat Jaume I (Spain) [10]	BRUJA hand
+University of Brasília (UnB)	UnB-Hand
+Academic/Industry (unspecified) [12]	F1 Hand
+Drexel University (P. Oh Lab) [13]	HDHM (Highly Dexterous Humanoid Manipulator)
+Imperial College London (Dyson School of Design Engineering) [9]	OLYMPIC
+SCHUNK GmbH & Co. KG	S5FH
+	Schunk WSG-32
+Barrett Technology	BarrettHand BH8-282
+TU Berlin (Robotics and Biology Lab) [15]	RBO Hand 3
+Academic (unspecified institution; RoboSoft 2019, Zhou/Chen/Chang/Liu/Chen/Wang) [20]	BCL-4 Soft Gripper
+	BCL-6 Soft Gripper
+	BCL-8 Soft Gripper
+	BCL-13 Soft Gripper
+Yale University GRAB Lab -- Yale OpenHand Project [18]	Yale OpenHand Model T42PF
+	Yale OpenHand Model T42PP
+	Yale OpenHand Model O
+	Yale OpenHand Model FG
+	Yale OpenHand Model Q
+Harbin Institute of Technology / DLR (joint project) [22]	HIT-DLR II Hand
+Academic (unspecified institution) [23]	dual-actuated mini X-hand
+Prensilia srl / Istituto Italiano di Tecnologia [24]	SoftHand 2 Pro
+	Barrett Hand BH-280
+Open Bionics Ltd (UK) [26]	Dextrus 2.0
+InMoov open-source project (Gael Langevin) [26]	InMoov
+Limbitless Solutions (University of Central Florida, non-profit) [26]	Limbitless
+Academic (unspecified Spanish research group) [26]	IMMA hand
+Franka Robotics (formerly Franka Emika)	Franka Emika Panda Gripper (Franka Hand)
+Kinova Inc.	Kinova JACO 3-Finger Gripper (KG-3)
+OnRobot	RG2
+DH-Robotics Technology Co., Ltd	PGI-140-80
+Academic (unspecified institution) [31]	DexCo Hand
+Inspire-Robots Technology Co., Ltd	Inspire RH56 series (five-finger hand)
+Karlsruhe Institute of Technology (H2T lab) [33]	ARMAR-6 hand
+Carnegie Mellon University (Robotics Institute) [34]	DeltaHands
+Academic (unspecified, Odagaki et al.) [35]	Rehand II
+Harbin Institute of Technology [36]	HIT-VI hand
+Academic (unspecified institution) [21]	AVS Hand
+Academic (unspecified institution) [37]	Custom - Adaptive Wrapping Elastic Band Gripper
+Nanyang Technological University [38]	Custom - Robotic Grasping Unknown Objects (Deep-Learning Feature Detection)
+Academic (unspecified institution) [39]	Custom - Bionic Soft Fingers Hybrid Variable Stiffness
+Swedish Forestry Research Institute (Skogforsk) [40]	Custom - Real-time Log Grasping Forwarder
+TetherIA	Aero Hand Open [58]
+AGILINK (spin-off of AGIBOT) [59]	AGILINK OmniHand 3 Ultra-T [59]
+The Robot Studio (Rob Knight); maintained by IoT Design Shop [60]	DexHand [60]
+Figure AI [61]	Figure 03 Hand [61]
+LinkerBot / Beijing Linker Technology [62]	Linker Hand L20 [62]
+ETH Zurich Soft Robotics Lab; commercialized via ORCA Dexterity [63]	ORCA Hand [63]
+Robot Era (Xingdong Era), Beijing [64]	Robot Era XHand1 [64]
+New York University (Pinto Lab / General Robotics Lab) [65]	RUKA [65]
+Shadow Robot Company (with Google DeepMind) [66]	Shadow DEX-EE [66]
+Sharpa Robotics [67]	Sharpa Wave [67]
+Tesla, Inc. [68]	Tesla Optimus Gen 3 hand [68]
+Tesollo Inc. (South Korea) [69]	Tesollo DG-5F-S (20-DoF) [69]
+Unitree Robotics [70]	Unitree Dex5-1 [70]
+Wonik Robotics [71]	Wonik Allegro Hand V5 [71]
+Wuji Technology (parent Pan-Motor) [72]	Wuji Hand 2 [72]
+1X Technologies [57]	1X NEO hand [57]

@@ -1,0 +1,129 @@
+Papers	Link	HandName
+A 3D Printed Soft Robotic Hand With Embedded Soft Sensors for Direct Transition Between Hand Gestures and Improved Grasping Quality and Diversity	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9726204	Custom Hand (ACES-V2)
+PUT-hand—Hybrid industrial and biomimetic gripper for elastic object manipulation	https://www.mdpi.com/2079-9292/9/7/1147	Custom Hand
+Grasping force control of multi-fingered robotic hands through tactile sensing for object stabilization	https://www.mdpi.com/1424-8220/20/4/1050	Shadow Hand
+Co-optimization of robotic design and skill inspired by human hand evolution	https://iopscience.iop.org/article/10.1088/1748-3190/ac884e/meta	Custom Hand
+Dexterous manipulation of unknown objects using virtual contact points	https://www.mdpi.com/2218-6581/8/4/86	Allegro Hand
+Development of a Multisensory Underactuated Prosthetic Hand With Fully Integrated Electronics	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9919416	Custom Hand
+Human-Inspired Haptic-Enabled Learning From Prehensile Move Demonstrations	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9330549	ReFlex RightHand Robotics
+Leveraging Contact Forces for Learning to Grasp	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8793733	Barrett Hand
+Planning Visual-Tactile Precision Grasps via Complementary Use of Vision and Touch	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9996386	Allegro Hand
+Robot Synesthesia: In-Hand Manipulation with Visuotactile Sensing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10610532	Allegro Hand
+See to Touch: Learning Tactile Dexterity through Visual Incentives	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10611407	Allegro Hand
+A Dexterous Hand-Arm Teleoperation System Based on Hand Pose Estimation and Active Vision	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9906807	Shadow Hand
+DexTouch: Learning to Seek and Manipulate Objects With Tactile Dexterity	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10714461	Allegro Hand
+EyeSight Hand: Design of a Fully-Actuated Dexterous Robot Hand with Integrated Vision-Based Tactile Sensors and Compliant Actuation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10802778	Custom Hand (EyeSight Hand)
+Cable manipulation with a tactile-reactive gripper	https://journals.sagepub.com/doi/abs/10.1177/02783649211027233	Custom Hand
+GTac-Gripper: A Reconfigurable Under-Actuated Four-Fingered Robotic Gripper With Tactile Sensing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9793603	Custom Hand
+A 3D-printed neuromorphic humanoid hand for grasping unknown objects	https://www.cell.com/iscience/pdf/S2589-0042(22)00389-3.pdf	Custom Hand
+Design of a 3D-Printed Soft Robotic Hand With Integrated Distributed Tactile Sensing	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9706272	Custom Hand
+From grasping to manipulation with gecko-inspired adhesives on a multifinger gripper	https://www.science.org/doi/abs/10.1126/scirobotics.abi9773	Custom Hand
+Efficient Grasp Planning and Execution With Multifingered Hands by Surface Fitting	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8760432	Barrett Hand
+Leveraging Kernelized Synergies on Shared Subspace for Precision Grasping and Dexterous Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9530247	Dexmart
+Learning a Shape-Conditioned Agent for Purely Tactile In-Hand Manipulation of Various Objects	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10802864	DLR-Hand II
+Robotic Manipulation of Hand Tools: The Case of Screwdriving	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10610831	Shadow Hand
+Dexvip: Learning dexterous grasping with human hand pose priors from video	https://proceedings.mlr.press/v164/mandikal22a.html	Shadow Hand
+Learning synergies based in‐hand manipulation with reward shaping	https://ietresearch.onlinelibrary.wiley.com/doi/abs/10.1049/trit.2019.0094	Shadow Hand
+Natural object manipulation using anthropomorphic robotic hand through deep reinforcement learning and deep grasping probability network	https://link.springer.com/article/10.1007/s10489-020-01870-6	Shadow Hand
+Inverse kinematics of high dimensional robotic arm-hand systems for precision grasping	https://link.springer.com/article/10.1007/s10846-021-01349-7	Barrett Hand
+Object manipulation with an anthropomorphic robotic hand via deep reinforcement learning with a synergy space of natural hand poses	https://www.mdpi.com/1424-8220/21/16/5301	ADROIT hand
+Planar in-hand manipulation via motion cones	https://journals.sagepub.com/doi/abs/10.1177/0278364919880257	Custom Hand + 2 pushing mechanisms
+Dexterous functional grasping	https://openreview.net/forum?id=93qz1k6_6h	LEAP hand
+Automated Design of Embedded Constraints for Soft Hands Enabling New Grasp Strategies	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9857591	Custom Hand (Pisa/ITT SoftHand)
+Benchmarking a Robot Hand’s Ability to Translate Objects Using Two Fingers	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9619910	Custom Hand
+Design and Experiment of an Anthropomorphic Robot Hand for Variable Grasping Stiffness	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9469870	Custom Hand
+Systematic object-invariant in-hand manipulation via reconfigurable underactuation: Introducing the RUTH gripper	https://journals.sagepub.com/doi/abs/10.1177/02783649211048929	Custom Hand
+Deep dynamics models for learning dexterous manipulation	https://proceedings.mlr.press/v100/nagabandi20a.html	Shadow Hand
+H-InDex: Visual Reinforcement Learning with Hand-Informed Representations for Dexterous Manipulation	https://proceedings.neurips.cc/paper_files/paper/2023/hash/eb4b1f7feadcd124a59de6ff7b9196f3-Abstract-Conference.html	Shadow Hand
+A deep learning approach for final grasping state determination from motion trajectory of a prosthetic hand	https://www.sciencedirect.com/science/article/pii/S1877050919311810	Custom prosthetic hand
+Grasping posture of humanoid manipulator based on target shape analysis and force closure	https://www.sciencedirect.com/science/article/pii/S1110016821006207	Custom Hand
+Comparison of grasping performance of tendon and linkage transmission systems in an electric-powered low-cost hand prosthesis	https://asmedigitalcollection.asme.org/mechanismsrobotics/article-abstract/11/1/011018/401102	BruJa hand
+Design and Experiments of a Three-Fingered Dexterous Hand Based on Biomechanical Characteristics of Human Hand Synergies	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9643410	Custom Hand
+Development of a Robotic Hand Using Bioinspired Optimization for Mechanical and Control Design: UnB-Hand	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9403893	Custom Hand
+DexGraspNet: A Large-Scale Robotic Dexterous Grasp Dataset for General Objects Based on Simulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10160982	Shadow Hand
+Energy Gradient-Based Graphs for Planning Within-Hand Caging Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8794411	Custom Hand
+Exploring the Role of Palm Concavity and Adaptability in Soft Synergistic Robotic Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9119822	Custom Hand
+F1 Hand: A Versatile Fixed-Finger Gripper for Delicate Teleoperation and Autonomous Grasping	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9780226	Custom Hand
+Highly Dexterous Humanoid Manipulator (HDHM) Designed for Avatar Systems	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10043492	Custom Hand
+Improving Robotic Manipulation Without Sacrificing Grasping Efficiency: A Multi-Modal, Adaptive Gripper With Reconfigurable Finger Bases	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9447682	Custom Hand
+Kinesthetic Sensing for Peg-In-Hole Assembly Based on In-Hand Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9523771	Custom Hand
+Living Object Grasping Using Two-Stage Graph Reinforcement Learning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9359355	Shadow Hand
+Modeling and Evaluation of Robust Whole-Hand Caging Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8626491	Custom Hand
+Modular, Accessible, Sensorized Objects for Evaluating the Grasping and Manipulation Capabilities of Grippers and Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9144425	Custom Hand
+Morphology Specific Stepwise Learning of In-Hand Manipulation With a Four-Fingered Hand	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8616845	Allegro Hand
+OLYMPIC: A Modular, Tendon-Driven Prosthetic Hand With Novel Finger and Wrist Coupling Mechanisms	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8917699	Custom Hand
+Object manipulation by integrated control of Independent Anthropomorphic Hand and Arm Systems	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9649785	Allegro Hand
+Peg-in-Hole Assembly With Dual-Arm Robot and Dexterous Robot Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9811265	Allegro Hand
+RBO Hand 3: A Platform for Soft Dexterous Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9761831	Custom Hand
+Reconfigurable Underactuated Adaptive Gripper Designed by Morphological Computation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9811738	Custom Hand
+Synergy-Based Control of Underactuated Anthropomorphic Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8367781	S5FH
+Towards Complex and Continuous Manipulation: A Gesture Based Anthropomorphic Robotic Hand Design	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9420232	Custom Hand
+A closed-loop bin picking system for entangled wire harnesses using bimanual and dynamic manipulation	https://www.sciencedirect.com/science/article/pii/S073658452300145X	Custom Hand
+A Variable Stiffness Actuation Based Robotic Hand Designed for Interactions	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10164810	Custom Hand (AVS Hand)
+Bi-DexHands: Towards Human-Level Bimanual Dexterous Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10343126	Shadow Hand
+Deep Predictive Model Learning With Parametric Bias: Handling Modeling Difficulties and Temporal Model Changes	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10105648	Custom Hand
+DexDLO: Learning Goal-Conditioned Dexterous Policy for Dynamic Manipulation of Deformable Linear Objects	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10610754	Shadow Hand
+Grasp Multiple Objects With One Hand	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10460998	Shadow Hand
+Robust In-Hand Manipulation with Extrinsic Contacts	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10611664	Schunk WSG-32
+Path planning for within-hand manipulation over learned representations of safe states	https://link.springer.com/chapter/10.1007/978-3-030-33950-0_38	Yale Model T-42
+Toward human-like grasp: Dexterous grasping via semantic representation of object-hand	http://openaccess.thecvf.com/content/ICCV2021/html/Zhu_Toward_Human-Like_Grasp_Dexterous_Grasping_via_Semantic_Representation_of_Object-Hand_ICCV_2021_paper.html	Shadow Hand
+A 22-DOFs Bio-inspired Soft Hand Achieving 6 Kinds of In-hand Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9517366	Custom Hand
+A Bidirectional Soft Biomimetic Hand Driven by Water Hydraulic for Dexterous Underwater Grasping	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9682546	Custom Hand
+A Geometric Approach for Grasping Unknown Objects With Multifingered Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9256325	Barrett Hand BH8-282
+A Grasping Component Mapping Approach for Soft Robotic End-Effector Control	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8722773	Custom Hand (BCL-4 Soft Gripper)
+A Grasping Component Mapping Approach for Soft Robotic End-Effector Control	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8722773	Custom Hand (BCL-6 Soft Gripper)
+A Grasping Component Mapping Approach for Soft Robotic End-Effector Control	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8722773	Custom Hand (BCL-13 Soft Gripper)
+A Grasping Component Mapping Approach for Soft Robotic End-Effector Control	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8722773	Custom Hand (BCL-8 Soft Gripper)
+An Anthropomorphic Robotic Finger With Innate Human-Finger-Like Biomechanical Advantages Part II: Flexible Tendon Sheath and Grasping Demonstration	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9882973	Custom Hand
+Anthropomorphic Twisted String-Actuated Soft Robotic Gripper With Tendon-Based Stiffening	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9969176	Custom Hand
+Autonomous Bimanual Functional Regrasping of Novel Object Class Instances	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9035030	Schunk SVH
+C-Shaped Bidirectional Stiffness Joint Design For Anthropomorphic Hand	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9928329	Custom Hand
+Combining Analytical Modeling and Learning to Simplify Dexterous Manipulation With Adaptive Robot Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8590757	Yale OpenHand Model T42PF
+Combining Analytical Modeling and Learning to Simplify Dexterous Manipulation With Adaptive Robot Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8590757	Yale OpenHand Model T42PP
+Combining Analytical Modeling and Learning to Simplify Dexterous Manipulation With Adaptive Robot Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8590757	Yale OpenHand Model O
+Combining Analytical Modeling and Learning to Simplify Dexterous Manipulation With Adaptive Robot Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8590757	Yale OpenHand Model FG
+Complex In-Hand Manipulation Via Compliance-Enabled Finger Gaiting and Multi-Modal Planning	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9691924	Yale OpenHand Model Q
+DVGG: Deep Variational Grasp Generation for Dextrous Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9670681	HIT-DLR II Hand
+Deep Learning Method for Grasping Novel Objects Using Dexterous Hands	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9210744	Shadow Dexterous Hand Lite
+Design Principle of a Dual-Actuated Robotic Hand With Anthropomorphic Self-Adaptive Grasping and Dexterous Manipulation Abilities	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9666897	Custom Hand (dual-actuated mini X-hand)
+Visual dexterity: In-hand dexterous manipulation from depth	https://openreview.net/forum?id=wMDR6MHfIo	Custom Hand
+Learning dexterous in-hand manipulation	https://journals.sagepub.com/doi/abs/10.1177/0278364919887447	Shadow Hand
+Complex manipulation with a simple robotic hand through contact breaking and caging	https://www.science.org/doi/abs/10.1126/scirobotics.abd2666	Custom Hand
+Exploring augmented grasping capabilities in a multi-synergistic soft bionic hand	https://jneuroengrehab.biomedcentral.com/articles/10.1186/s12984-020-00741-y	Softhand 2 Pro
+Grasping Time and Pose Selection for Robotic Prosthetic Hand Control Using Deep Learning Based Object Detection	https://link.springer.com/article/10.1007/s12555-021-0449-6	Custom prosthetic hand
+Generative Attention Learning: A “GenerAL” framework for high-performance multi-fingered grasping in clutter	https://link.springer.com/article/10.1007/s10514-020-09907-y	Barrett Hand BH-280
+Generative Attention Learning: A “GenerAL” framework for high-performance multi-fingered grasping in clutter	https://link.springer.com/article/10.1007/s10514-020-09907-y	RH8D
+Grasping ability and motion synergies in affordable tendon-driven prosthetic hands controlled by able-bodied subjects	https://www.frontiersin.org/articles/10.3389/fnbot.2020.00057/full	Dextrus 2.0
+Grasping ability and motion synergies in affordable tendon-driven prosthetic hands controlled by able-bodied subjects	https://www.frontiersin.org/articles/10.3389/fnbot.2020.00057/full	InMoov
+Grasping ability and motion synergies in affordable tendon-driven prosthetic hands controlled by able-bodied subjects	https://www.frontiersin.org/articles/10.3389/fnbot.2020.00057/full	Limbitless
+Grasping ability and motion synergies in affordable tendon-driven prosthetic hands controlled by able-bodied subjects	https://www.frontiersin.org/articles/10.3389/fnbot.2020.00057/full	IMMA
+Shared control–based bimanual robot manipulation	https://www.science.org/doi/abs/10.1126/scirobotics.aaw0955	Custom Hand
+Learning object manipulation skills via approximate state estimation from real videos	https://proceedings.mlr.press/v155/petrik21a.html	Franka Emika Panda Gripper
+Benchmarking anthropomorphic hands through grasping simulations	https://academic.oup.com/jcde/article-abstract/9/2/330/6537162	IMMA
+Soft robotic gripper with chambered fingers for performing in-hand manipulation	https://www.mdpi.com/2076-3417/9/15/2967	Custom Hand
+Development of Cable-driven Anthropomorphic Robot Hand	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9345451	Custom Hand
+Fast Reactive Grasping with In-Finger Vision and In-Hand FPGA-accelerated CNNs	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9636043	Custom Hand
+Picking Thin Objects by Tilt-and-Pivot Manipulation and Its Application to Bin Picking	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9197493	Robotiq 2F
+Rehand II: Wire-Driven Five-Fingered Electric Prosthetic Hand Utilizing Elasticity of a Cosmetic Glove	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8856658	Custom Hand
+Shallow-Depth Insertion: Peg in Shallow Hole Through Robotic In-Hand Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8598749	Custom Hand
+Transcend Anthropomorphic Robotic Grasping With Modular Antagonistic Mechanisms and Adhesive Soft Modulations	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8675260	Custom Hand
+Adaptive wrapping with active elastic band-based gripper for stable in-hand manipulation	https://www.sciencedirect.com/science/article/pii/S0924424724007374	Custom Hand
+DexGraspNet 2.0: Learning Generative Dexterous Grasping in Large-scale Synthetic Cluttered Scenes	https://openreview.net/forum?id=5W0iZR9J7h	LEAP hand
+Robotic Grasping of Unknown Objects Based on Deep Learning-Based Feature Detection	https://pmc.ncbi.nlm.nih.gov/articles/PMC11314913/	Custom Hand
+A multi-stage approach for desired part grasping under complex backgrounds in human-robot collaborative assembly	https://www.sciencedirect.com/science/article/pii/S1474034624004269	PGI-140-80
+Robust planning for multi-stage forceful manipulation	https://journals.sagepub.com/doi/abs/10.1177/02783649231198560	Franka Emika Panda Gripper
+Interactive Prompt-Guided Robotic Grasping for Arbitrary Objects Based on Promptable Segment Anything Model and Force-Closure Analysis	https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/aisy.202400404	Kinova Jaco
+Generative factor chaining: Coordinated manipulation with diffusion-based factor graph	https://openreview.net/forum?id=9r1hE0wux3	Franka Emika Panda Gripper
+Synergistic Pushing and Grasping for Enhanced Robotic Manipulation Using Deep Reinforcement Learning	https://search.proquest.com/openview/64a827ad425264ea934942791fb828d1/1?pq-origsite=gscholar&cbl=2032444	RG2 parallel jaw gripper
+A combined learning and optimization framework to transfer human whole-body loco-manipulation skills to mobile manipulators	https://www.sciencedirect.com/science/article/pii/S0921889025000442	Franka Emika Panda Gripper
+Real-time target point identification and automated log grasping by a forwarder, using a single stereo camera for both object detection and boom-tip control	https://www.silvafennica.fi/article/23062	Custom Hand
+Towards Efficient Robotic Manipulation of Deformable Objects by Learning Dynamics Models and Adaptive Policies	https://aaltodoc.aalto.fi/items/26ce42b3-b1ca-48d6-a03f-593c2003e107	Franka Emika Panda Gripper
+A Dexterous and Compliant (DexCo) Hand Based on Soft Hydraulic Actuation for Human-Inspired Fine In-Hand Manipulation	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10771693	Custom Hand
+A Surprisingly Efficient Representation for Multi-Finger Grasping	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10611424	Inspire five finger hand
+Bi-KVIL: Keypoints-based Visual Imitation Learning of Bimanual Manipulation Tasks	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10610763	ARMAR-6 hand
+Bionic Soft Fingers with Hybrid Variable Stiffness Mechanisms for Multimode Grasping	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10611680	Custom Hand
+Contact-Implicit Model Predictive Control for Dexterous In-hand Manipulation: A Long-Horizon and Robust Approach	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10801751	Allegro Hand
+DeltaHands: A Synergistic Dexterous Hand Framework Based on Delta Robots	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10380685	Custom Hand
+Direct Self-Identification of Inverse Jacobians for Dexterous Manipulation Through Particle Filtering	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10611052	Yale OpenHand Model O
+Learning Human-Like Functional Grasping for Multifinger Hands From Few Demonstrations	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10577462	Schunk SVH
+Semi-Autonomous Grasping Control of Prosthetic Hand and Wrist Based on Motion Prior Field	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10522893	Mia Hand
