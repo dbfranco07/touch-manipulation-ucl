@@ -1,0 +1,42 @@
+<mujoco model="leap_task_world">
+  <!--
+    The manipulation scene, minus the hand: one free-floating cube, two fixed
+    cameras, lighting. Factored out so that leap_task_scene.xml (stock hand) and
+    leap_touch_scene.xml (hand with fingertip touch sensors) are guaranteed to be
+    testing the *same* task. If the cube were declared twice they could drift, and
+    E3's whole claim is that only the sensor model changed.
+  -->
+
+  <statistic center="0 0 0.15" extent="0.4"/>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="140" elevation="-25"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <material name="cube_mat" rgba="0.85 0.3 0.2 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0.2 0 0.6" dir="-0.3 0 -1" directional="true"/>
+
+    <!-- Fixed viewpoints so every experiment's gif is directly comparable. -->
+    <camera name="side" pos="0.28 -0.42 0.34" xyaxes="0.83 0.56 0 -0.19 0.28 0.94"/>
+    <camera name="top" pos="0.02 -0.02 0.42" xyaxes="1 0 0 0 1 0"/>
+
+    <!--
+      40 mm cube. Default density (1000 kg/m^3) gives 64 g, close to the 3D-printed
+      and foam cubes used in in-hand reorientation work. friction 0.7 and these
+      solref/solimp values are deliberate choices of ours, not measured values --
+      see E3 for how far untracked contact choices move the reported numbers.
+    -->
+    <body name="cube" pos="0.012 -0.020 0.165">
+      <freejoint name="cube_free"/>
+      <geom name="cube" type="box" size="0.02 0.02 0.02" material="cube_mat"
+            friction="0.7 0.005 0.0001" solref="0.005 1" solimp="0.99 0.999 0.001"/>
+    </body>
+  </worldbody>
+</mujoco>

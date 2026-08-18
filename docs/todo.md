@@ -68,6 +68,23 @@ Three people. One adviser deliverable per week. Roles:
       the other three as a measured exclusion
 - [ ] Add `sharpa_wave` to `MODELS` in `sample/audit_hand_models.py` and regenerate
       `sim_fidelity.csv` + the table in `docs/survey/README.md` together
+- [x] LEAP Hand sim experiments (`docs/experiments/leap/`) - E0-E4, sim-only, no training.
+      Turns the three static XML observations in `docs/survey/README.md` into measured
+      numbers. Headlines: the menagerie LEAP model commands up to **3.14x** the XC330
+      stall torque (10/16 joints) and *ejects* the cube where the torque-limited model
+      holds it at 22.2 N; an invented tactile model swings the sensed force **5.4x**
+      (37-201 N) against a fixed 61.4 N of true contact, with overlapping pads
+      double-counting up to 2.5x; LEAP's real control rate is **20 Hz**, published only
+      in a training config, so `control_freq_hz` in `hands.csv` can move off `unclear`
+- [ ] Act on the three schema changes E4 recommends **before** Tier-1 coding:
+      split `code_released` into `artifacts_released` + `dependency_obtainable` (Isaac
+      Gym Preview 4 is discontinued and every Isaac-Gym-trained paper inherits that),
+      add `sensor_model_released`, and separate "evaluable" from "replicable"
+- [ ] Add the XC330-M288-T stall torque (0.93 N.m @ 5.0 V) to `hands.csv` under the
+      already-registered `robotis-2026-xc330-datasheet` key - currently absent
+- [ ] Drop the "LEAP contact parameters are untuned" line from the survey draft. It is
+      true of other menagerie hands but **not** LEAP (friction .2/.5, solref 0.0001 1);
+      `sim_fidelity.csv` already records `geoms_default_friction=0` for it
 - [ ] Capability-requirement matrix (method family x hardware property)
 - [ ] Reproducibility numbers
 - [ ] Cost-capability frontier plot

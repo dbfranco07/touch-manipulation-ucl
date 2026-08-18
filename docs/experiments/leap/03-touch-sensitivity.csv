@@ -1,0 +1,9 @@
+coverage,site_scale_x_geom,fingertip_solref,n_touch_sensors,sensors_ever_triggered,peak_sensed_n,mean_sensed_n,peak_true_contact_n,mean_true_contact_n,captured_fraction,contact_duty_pct
+fingertip,1.0,0.0001 1 (as shipped),16,5,37.402,11.453,61.393,22.317,0.263,97.9
+fingertip,1.5,0.0001 1 (as shipped),16,7,107.528,32.035,61.393,22.317,0.737,97.9
+fingertip,2.5,0.0001 1 (as shipped),16,11,193.608,52.383,61.393,22.317,1.201,97.9
+fingertip+phalanx,1.0,0.0001 1 (as shipped),42,7,48.259,15.982,61.393,22.317,0.381,97.9
+fingertip+phalanx,1.5,0.0001 1 (as shipped),42,11,140.1,45.38,61.393,22.317,1.036,97.9
+full-hand,1.0,0.0001 1 (as shipped),71,12,103.353,33.866,61.393,22.317,1.379,97.9
+full-hand,1.5,0.0001 1 (as shipped),71,18,201.096,69.899,61.393,22.317,2.514,97.9
+full-hand,1.5,0.02 1,71,18,185.322,74.823,57.094,24.15,2.481,98.2

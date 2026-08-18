@@ -1,0 +1,24 @@
+<mujoco model="leap_rh_task">
+  <!--
+    A minimal manipulation scene for the LEAP Hand: the shipped menagerie hand,
+    fixed palm-up at the world origin, with one free-floating cube resting in the
+    palm.
+
+    This file exists because leap_hand/ ships nothing like it. scene_right.xml is
+    the hand plus a checkerboard floor: no object, no wrist, no arm, no task. Every
+    published LEAP result supplies this scene privately and none of them publish
+    it, which is exactly the reproducibility point the survey is making -- so this
+    scene is ours, hand-tuned, and is NOT a reproduction of any paper's setup.
+
+    Geometry rationale (measured by experiments/leap/e0_drive.py):
+      the palm body sits at z=0.100 with its +z axis pointing up; fingertips rest
+      at z=0.1195 and flexing any mcp joint raises them toward +z, i.e. the fingers
+      curl up over the palm. The cube therefore starts just above the palm and
+      settles onto it under gravity before the fingers close.
+
+    Assets resolve through the `assets` symlink in this directory, which points at
+    mujoco_menagerie/leap_hand/assets -- the menagerie clone is never modified.
+  -->
+  <include file="../../../mujoco_menagerie/leap_hand/right_hand.xml"/>
+  <include file="_task_world.xml"/>
+</mujoco>
